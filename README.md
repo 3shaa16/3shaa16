@@ -1,24 +1,32 @@
-# Hi, I’m Trisha 👋
+<div align="center">
 
-🎓 MS Computer Science student at San Diego State University  
-🚗 Car enthusiast combining my love for cars and technology as a Software Engineering Intern at BMW Group USA  
-💻 Interested in software automation, cloud infrastructure, systems engineering, and building useful tools  
+# Hi, I’m Trisha Hegde 👋
 
-## What I’m Working On
+### Software Engineer · M.S. Computer Science @ San Diego State University
 
-- Automating engineering workflows and data-processing tasks at BMW
-- Building cloud, networking, and full-stack projects
-- Exploring Python, Java, Angular, Perl, VBA, Linux, Git, and DevOps
-- Learning how software supports real-world automotive and infrastructure systems
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F77F00&center=true&vCenter=true&width=650&lines=Building+software+that+moves+in+the+real+world;Automation+%7C+Cloud+%7C+Systems+Engineering;Always+learning.+Always+building." alt="Typing SVG" />
 
-## Tech I Enjoy
+<p>
+  <a href="mailto:thegde2532@sdsu.edu">
+    <img src="https://img.shields.io/badge/Email-F97316?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/trishahegde7/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/3shaa16">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-Python • Java • JavaScript • Angular • Perl • VBA • Linux • Git • Cloud Computing • REST APIs • SQL • Data Visualization
+</div>
 
-## Fun Fact
+---
 
-🧠 I love solving challenging math problems—the feeling when everything finally clicks is the best boost!
+## ⚡ About Me
 
-## Let’s Connect
-
-[LinkedIn](https://www.linkedin.com/in/trishahegde7) • [GitHub](https://github.com/3shaa16) • [Email](mailto:trishahegde777@gmail.com)
+```text
+🎓 M.S. Computer Science student at San Diego State University
+🚗 Software Engineering Intern at BMW Group USA
+🛠️ Interested in automation, cloud infrastructure, systems, and full-stack engineering
+🧠 I enjoy mathematics, debugging difficult problems, and turning ideas into useful tools
+🌎 Currently building my path across software, automotive technology, and intelligent systems
