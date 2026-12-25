@@ -2,31 +2,69 @@
 
 # Hi, I’m Trisha Hegde 👋
 
-### Software Engineer · M.S. Computer Science @ San Diego State University
+### M.S. Computer Science @ San Diego State University
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F77F00&center=true&vCenter=true&width=650&lines=Building+software+that+moves+in+the+real+world;Automation+%7C+Cloud+%7C+Systems+Engineering;Always+learning.+Always+building." alt="Typing SVG" />
-
-<p>
-  <a href="mailto:thegde2532@sdsu.edu">
-    <img src="https://img.shields.io/badge/Email-F97316?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/trishahegde7/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/3shaa16">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+Problem+Solver;Automation+%7C+Cloud+%7C+Systems;Building+useful+technology+one+project+at+a+time." />
 
 </div>
 
 ---
 
-## ⚡ About Me
+## 👩🏻‍💻 About Me
+
+- 🎓 M.S. Computer Science student at **San Diego State University**
+- 💼 Previously **Software Engineering Intern at BMW Group USA**  
+- 🛠️ Interested in software engineering, automation, cloud infrastructure, data, and systems
+- 🧠 I enjoy mathematics, debugging complex problems, and building practical tools
+- 🚗 Passionate about the intersection of technology and automotive systems
+
+---
+
+## 🧰 Languages & Technologies
+
+### Programming Languages
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=light" />
+
+</div>
+
+<p align="center">
+Python · Java · C/C++ · JavaScript · TypeScript
+</p>
+
+### Frameworks, Tools & Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=angular,react,html,css,linux,git,docker,aws,mysql,postgres,github&theme=light" />
+
+</div>
+
+<p align="center">
+Angular · React · HTML · CSS · Linux · Git · Docker · AWS · MySQL · PostgreSQL · GitHub
+</p>
+
+### Also Experienced With
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=perl,bash,powershell&theme=light" />
+
+</div>
+
+<p align="center">
+Perl · VBA · Bash · REST APIs · SQL · CI/CD · Cloud Computing · Data Visualization
+</p>
+
+---
+
+## 🚀 What I’ve Worked On
 
 ```text
-🎓 M.S. Computer Science student at San Diego State University
-🚗 Software Engineering Intern at BMW Group USA
-🛠️ Interested in automation, cloud infrastructure, systems, and full-stack engineering
-🧠 I enjoy mathematics, debugging difficult problems, and turning ideas into useful tools
-🌎 Currently building my path across software, automotive technology, and intelligent systems
+⚙️ Automated engineering workflows and data-processing tasks
+☁️ Built and explored cloud-based applications and infrastructure
+📊 Worked with data analysis, quality checks, and visualization
+🖥️ Developed full-stack and software engineering projects
+🚘 Learned how software supports real-world automotive systems
