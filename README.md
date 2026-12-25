@@ -58,13 +58,4 @@ Angular · React · HTML · CSS · Linux · Git · Docker · AWS · MySQL · Pos
 Perl · VBA · Bash · REST APIs · SQL · CI/CD · Cloud Computing · Data Visualization
 </p>
 
----
 
-## 🚀 What I’ve Worked On
-
-```text
-⚙️ Automated engineering workflows and data-processing tasks
-☁️ Built and explored cloud-based applications and infrastructure
-📊 Worked with data analysis, quality checks, and visualization
-🖥️ Developed full-stack and software engineering projects
-🚘 Learned how software supports real-world automotive systems
